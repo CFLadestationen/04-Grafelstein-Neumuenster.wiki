@@ -1,3 +1,3 @@
 #Grafelstein-Neumuenster
 
-![Position](http://www.goingelectric.de/forum/resources/image/16002)
+![Position](http://www.goingelectric.de/forum/resources/image/16456)
